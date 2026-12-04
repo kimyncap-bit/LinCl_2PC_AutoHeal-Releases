@@ -1,9 +1,10 @@
 {
-  "version": "5.1.0",
+  "version": "5.1.2",
   "base_version": "nuitka-4",
   "channel": "stable",
-  "release_notes": "린클랩 2PC 업데이트 (v5.1.0)\n[셀프지정]\n● 격수 앱이 법사와 연결되면 셀프지정 방법을 10초 동안 알려줘요.\n● 격수 창과 법사 창의 크기가 달라도(예: 격수 창이 2배) 셀프지정이 이름을 잘 찾아요.\n● 큰 창(고해상도)에서도 셀프지정이 멈추지 않아요.\n● 격수 앱 「기억함」 칸에 칭호 대신 실제 기억한 이름이 보여요.\n\n[연결]\n● 일부 공유기(랜)에서 순간이동 뒤 격수 찾기와 셀프지정이 안 되던 문제를 고쳤어요.\n● 인터넷 연결에서 큰 자료가 몰릴 때 일부 신호가 빠지던 문제를 고쳤어요.",
+  "release_notes": "린클랩 2PC 업데이트 (v5.1.2)\n[격수 찾기]\n● 짧은 이름(외자 등)이나 찾는 칸 끝에 걸친 이름도 다시 찾기에서 덜 놓쳐요.\n\n[업데이트]\n● 격수 앱과 법사 앱의 버전이 다르면 업데이트를 권하는 창을 한 번 띄워요.\n\n[기록]\n● 격수 찾기 실패와 헛힐 원인을 분석할 수 있도록 기록과 화면 사진을 보강했어요.",
   "changelog": {
+    "5.1.2": "[격수 찾기]\n● 짧은 이름(외자 등)이나 찾는 칸 끝에 걸친 이름도 다시 찾기에서 덜 놓쳐요.\n\n[업데이트]\n● 격수 앱과 법사 앱의 버전이 다르면 업데이트를 권하는 창을 한 번 띄워요.\n\n[기록]\n● 격수 찾기 실패와 헛힐 원인을 분석할 수 있도록 기록과 화면 사진을 보강했어요.",
     "5.1.0": "[셀프지정]\n● 격수 앱이 법사와 연결되면 셀프지정 방법을 10초 동안 알려줘요.\n● 격수 창과 법사 창의 크기가 달라도(예: 격수 창이 2배) 셀프지정이 이름을 잘 찾아요.\n● 큰 창(고해상도)에서도 셀프지정이 멈추지 않아요.\n● 격수 앱 「기억함」 칸에 칭호 대신 실제 기억한 이름이 보여요.\n\n[연결]\n● 일부 공유기(랜)에서 순간이동 뒤 격수 찾기와 셀프지정이 안 되던 문제를 고쳤어요.\n● 인터넷 연결에서 큰 자료가 몰릴 때 일부 신호가 빠지던 문제를 고쳤어요.",
     "5.0.0": "[격수 지정 · 기억]\n● 격수를 한번만 지정하면 다시 지정할 필요없도록 기억해요.\n● 다른 격수를 지정하고 싶으면 '리셋'을 누르던지 앱을 껐다 켜세요.\n● 격수가 이미 지정돼 있을 때 따라가기를 다시 누르면 새로 찾지 않고 따라가기만 다시 켜요.\n● 격수 설정창의 셀프지정 · 다시 찾기 · 격수 기억을 「셀프지정·격수기억」 스위치 하나로 합쳤어요. 끄면 예전처럼 법사 마우스로 지정해요.\n● 칭호 없는 흰 이름 격수는 셀프지정으로 찾지 못해요. 셀프지정을 끄고 법사 마우스로 지정해 주세요.\n\n[격수 찾기 · 서큐텔]\n● 격수이름표가 보라색으로 변해도 찾아요.\n● 격수 이름을 띄어쓰기 해도 격수 지정이 제대로 돼요.\n● 비슷한 이름의 다른 사람을 격수로 착각하는 일을 크게 줄였어요.\n● 서큐텔 뒤 다시 찾을 때 격수를 좀더 정확히 겨냥해 눌러요.\n● 서큐텔 뒤 격수 이름이 반쯤만 보이는 채로 멈춰 헛클릭하던 일을 줄였어요.\n\n[HP · MP]\n● HP · MP를 게임 화면 숫자(예: HP 98/330)로 읽어 %가 더 정확해요.\n● 게임 창 위아래 검은 띠가 있는 PC에서도 MP 인식 자리가 맞게 잡혀요.\n● 법사 MP를 좀더 빨리 읽어요.\n● 격수 · 법사 화면의 HP · MP 칸이 막대와 숫자로 보이고, 격수 MP도 보여요.\n\n[업데이트 · 그 밖]\n● 법사 앱을 켤 때 격수와 연결 시간이 빨라졌어요.\n● 앱이 PC에 남기는 기록 파일을 주기적으로 정리해요.",
     "4.0.30": "● 따라가기 · 파티힐이 멈췄을 때 F1 · F2 칸에 「멈춤·눌러서 시작」 표시가 뜨지 않던 문제를 고쳤어요.",
@@ -34,16 +35,16 @@
   "mandatory": false,
   "apps": {
     "warrior": {
-      "download_url": "https://dl.lincllab.com/5.1.0/LinCl_2PC_AutoHeal-Warrior_Setup.exe",
-      "sha256": "98b69b27cf07726f1963b0b62ba114357441d5b84319416f1d92ca24c2692e71",
-      "update_url": "https://dl.lincllab.com/5.1.0/LinCl_2PC_AutoHeal-Warrior_Update.exe",
-      "update_sha256": "a5d1b49a87381853be404dc96b268996b7205ad64996daa887bb4cfac636674c"
+      "download_url": "https://dl.lincllab.com/5.1.2/LinCl_2PC_AutoHeal-Warrior_Setup.exe",
+      "sha256": "f3810fa31522b5f1764f0d1c3d5d7957b7c2a8eacc46aeb97e96a042f54b56fb",
+      "update_url": "https://dl.lincllab.com/5.1.2/LinCl_2PC_AutoHeal-Warrior_Update.exe",
+      "update_sha256": "34a5cd70f9097c1f95b2df517308157fe77357a972771b2d4b3c1c394759228e"
     },
     "healer": {
-      "download_url": "https://dl.lincllab.com/5.1.0/LinCl_2PC_AutoHeal-Healer_Setup.exe",
-      "sha256": "8d0d689c2ea00f2b30f5a8988c75d0d9efd5209b65ade8f89d86c15058a7cdc2",
-      "update_url": "https://dl.lincllab.com/5.1.0/LinCl_2PC_AutoHeal-Healer_Update.exe",
-      "update_sha256": "88e213cd484ca8b2016811dcfc463a03c70546c73d268e9f501bc44236ae0e57"
+      "download_url": "https://dl.lincllab.com/5.1.2/LinCl_2PC_AutoHeal-Healer_Setup.exe",
+      "sha256": "367ad8b26e81b450b0c2b2be928e30c8602807ab200213abd3cf723f798865f6",
+      "update_url": "https://dl.lincllab.com/5.1.2/LinCl_2PC_AutoHeal-Healer_Update.exe",
+      "update_sha256": "a3c8c49f82fb44f7b56bc0748f95162088b7ffa9e87582780ee4109b7b8afae4"
     }
   }
 }
